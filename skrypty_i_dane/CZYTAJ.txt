@@ -1,0 +1,35 @@
+Skrypty i dane do laboratoriów z Unity 6.6 (6000.6.3f1), szablon Universal 3D (URP), Windows 11.
+
+CO JEST W TYM FOLDERZE
+Skrypty/  — skrypty gry w C# (Moneta, Pulapka, Meta, StanGry, MenuGlowne, PrzelotKamery, Przejscie, BramaPolany, LimitKlatek).
+            Skopiuj do Assets/Dolina/Skrypty.
+Editor/   — skrypty edytora (menu „Dolina” w górnym pasku). Skopiuj do Assets/Dolina/Editor.
+            DolinaNarzedzia.cs (L1: drzewa, malowanie terenu, roślinność, gracz), DolinaGra.cs (L2: prefaby, rozstawienie, rundy),
+            DolinaMenu.cs (L3: scena Menu), DolinaPolana.cs (L4: scena Polana od zera).
+Dane/     — Dolina_513.raw: mapa wysokości (16 bit, 513 × 513, kolejność bajtów Windows; teren 504 × 90 × 504 m, pozycja -252, -4, -252).
+            monety.json, pulapki.json, meta.json, roslinnosc.json — pozycje w centymetrach (X, Y, Z jak w Unreal; w Unity x = X/100, z = Y/100).
+            Skopiuj pliki .json do Assets/Dolina/Dane.
+
+ZASOBY, KTÓRE POBIERASZ SAM (wszystkie są DARMOWE)
+Tych plików nie ma w tym folderze. Licencje sklepów pozwalają używać zasobów we własnych projektach, ale nie pozwalają
+udostępniać (rozpowszechniać) samych plików innym osobom. Dlatego każdy pobiera je sam, na swoje konto, za darmo.
+
+1) Postać gracza — „Starter Assets: First Person + Third Person Character Controllers” (Unity Technologies), 0 zł
+   https://assetstore.unity.com/packages/essentials/starter-assets-thirdperson-updates-in-new-charactercontroller-pa-196526
+2) Tekstury terenu, trawa, paprocie, krzewy — „Terrain Sample Asset Pack” (Unity Technologies), 0 zł
+   https://assetstore.unity.com/packages/3d/environments/landscapes/terrain-sample-asset-pack-145808
+   Oba pakiety: zaloguj się kontem Unity → Add to My Assets → w Unity: Window > Package Management > Package Manager >
+   My Assets → Download → Import. Pokazane na filmie Laboratorium 1 (Unity).
+
+3) Drzewa — graby (European Hornbeam) z biblioteki Megascans. Są w darmowym projekcie „Electric Dreams Env” od Epic Games
+   w sklepie Fab (licencja Standard License — wolno ich używać także w Unity):
+   https://www.fab.com/listings/d79688f5-29be-4fb2-a650-2d4a813f5306
+   Jak je zdobyć:
+   a) zaloguj się kontem Epic Games → Add to My Library → w Epic Games Launcher: Biblioteka → Electric Dreams → Utwórz projekt
+      (Unreal Engine 5.8). Drzewa są w folderze Content/Megascans/3D_Plants/EuropeanHornbeam.
+      Otwarcie tego projektu i folderu Megascans jest pokazane na filmie Laboratorium 1 (Unreal Engine),
+      a na filmie Laboratorium 1 (Unity) — skąd pochodzą drzewa i jak je zaimportować.
+   b) w edytorze Unreal uruchom eksport_drzew_z_unreala.py (pole Cmd na dole edytora: py <ścieżka do pliku>) —
+      zapisze drzewa do .fbx i tekstury do .png,
+   c) python przerob_tekstury.py <folder_z_png> <folder_wynikowy> — tekstury w formacie URP (wymaga numpy i pillow),
+   d) pliki .fbx do Assets/Dolina/Drzewa/Modele, pliki .png do Assets/Dolina/Drzewa/Tekstury, potem w Unity: Dolina > 1.

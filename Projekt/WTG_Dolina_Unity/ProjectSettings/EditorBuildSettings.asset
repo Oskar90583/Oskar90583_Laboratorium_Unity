@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/Menu.unity
+    guid: 40f66aab9b57bce40a5b1bf498ce008b
+  - enabled: 1
+    path: Assets/Scenes/Poziom_1.unity
+    guid: 1e40aa3c639182e4493cecc4fea456e5
+  - enabled: 1
+    path: Assets/Scenes/Poziom_2.unity
+    guid: 4a8d319bdcd1fab4591902b132ac85a5
+  - enabled: 1
+    path: Assets/Scenes/Poziom_3.unity
+    guid: 5601aa9a93c6fd542a222f42b9005bac
+  - enabled: 1
+    path: Assets/Scenes/Polana.unity
+    guid: e79e0a5fc1b7efa4ab9e60dce6d15cbd
+  m_configObjects:
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
